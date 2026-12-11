@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS tp_php_mysql CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE tp_php_mysql;
+
+CREATE TABLE IF NOT EXISTS membres (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    nom VARCHAR(100) NOT NULL,
+    email VARCHAR(254) NOT NULL UNIQUE,
+    mot_de_passe VARCHAR(255) NOT NULL
+);
+
